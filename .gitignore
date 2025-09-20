@@ -1,0 +1,11 @@
+# .gitignore contents
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Generated database file (if you ever re-add it)
+products.db
+
+# Environment variables file (good practice to include)
+.env
