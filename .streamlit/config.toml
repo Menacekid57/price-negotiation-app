@@ -1,8 +1,30 @@
 # .streamlit/config.toml
-
 [theme]
-primaryColor="#5c82fb"
-backgroundColor="#0E1117"
-secondaryBackgroundColor="#262730"
-textColor="#FAFAFA"
+# Primary accent color for your app
+primaryColor="#90EE90" # Light Green
+
+# Background color for the main content area and widgets.
+# We'll override this with custom CSS for the floating effect.
+backgroundColor="#1a1a1a" # A dark grey, but transparency will make it blend
+
+# Background color for the sidebar and other secondary elements
+secondaryBackgroundColor="#1a1a1a" # Make sidebar dark too
+
+# Font color for text
+textColor="#F0F0F0" # Off-white for good contrast on dark background
+
+# Font family
+# You can choose "sans serif", "serif", or "monospace"
 font="sans serif"
+
+# --- CUSTOM WIDGET STYLES ---
+# The colors for inputs, buttons, etc., will be affected by these.
+# Streamlit widgets often inherit from these.
+# We'll use custom CSS to add the floating effect, but these set the base.
+[client]
+
+[global]
+# This is important for CSS to apply correctly when dealing with colors
+# that might be set by Streamlit internally.
+# Set it to false if you're using custom CSS to override backgrounds.
+dataBrowser = false
